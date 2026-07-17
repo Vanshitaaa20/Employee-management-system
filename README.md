@@ -166,23 +166,3 @@ Upload via the "Import CSV" button on the Employees page (visible to Super Admin
 ## API Documentation
 
 See [`API_DOCUMENTATION.md`](./API_DOCUMENTATION.md) for the full endpoint reference, request/response examples, and auth requirements.
-
-## Deployment (Bonus)
-
-To deploy for free:
-- **Backend:** Render / Railway (Node service) + MongoDB Atlas (free tier)
-- **Frontend:** Vercel / Netlify, pointing `VITE_API_URL` at your deployed backend
-
-Steps:
-1. Push this repo to GitHub.
-2. Create a MongoDB Atlas cluster, get the connection string, set it as `MONGO_URI` in your backend host's env vars along with `JWT_SECRET`.
-3. Deploy `backend/` as a Node web service.
-4. Deploy `frontend/` as a static site, setting `VITE_API_URL` to your backend's public URL + `/api`.
-5. Run `npm run seed` once against the deployed backend (or via a one-off script) to create demo accounts.
-
-## Design Notes / Assumptions
-
-- JWT is stateless; `/api/auth/logout` exists for API completeness and clears the token client-side (no server-side blacklist implemented, as it's out of scope for this assignment size).
-- Soft delete reassigns direct reports of a deleted manager to that manager's own manager (keeps the hierarchy connected rather than orphaning employees).
-- HR Manager cannot create, edit, or view-restricted-from Super Admin accounts, and cannot assign the Super Admin role, per the spec.
-- Employees can only edit `phone` and `profileImage` on their own record; all other field edits are silently dropped server-side even if sent by the client, so the UI restriction is defense-in-depth, not the only safeguard.
