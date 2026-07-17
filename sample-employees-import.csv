@@ -1,0 +1,4 @@
+employeeId,name,email,phone,password,department,designation,salary,joiningDate,role,status
+EMP101,John Carter,john.carter@ems.com,9123456780,Pass@1234,Marketing,Marketing Executive,60000,2023-02-14,employee,active
+EMP102,Priya Sharma,priya.sharma@ems.com,9123456781,Pass@1234,Finance,Financial Analyst,72000,2022-11-05,employee,active
+EMP103,Wei Zhang,wei.zhang@ems.com,9123456782,Pass@1234,Engineering,Backend Developer,95000,2023-06-01,employee,active
