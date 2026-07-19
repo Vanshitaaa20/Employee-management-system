@@ -9,7 +9,7 @@ import {
   IconLogout,
   IconTheme,
   IconBrandMark,
-} from '../icons/Navicons';
+} from '../icons/NavIcons';
 
 const navItems = [
   { to: '/dashboard', label: 'Dashboard', Icon: IconDashboard },

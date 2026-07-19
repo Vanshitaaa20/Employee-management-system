@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { IconAdd, IconSearch, IconExport, IconTrash, IconChevronDown } from '../icons/Navicons';
+import { IconAdd, IconSearch, IconExport, IconTrash, IconChevronDown } from '../icons/NavIcons';
 import { employeeApi } from '../api/endpoints';
 import type { Employee, PaginationInfo } from '../types';
 import { useAuth } from '../context/AuthContext';
